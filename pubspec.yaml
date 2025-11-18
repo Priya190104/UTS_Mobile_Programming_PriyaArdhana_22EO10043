@@ -1,0 +1,32 @@
+name: uts_mobileprogramming
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_native_splash: ^2.3.10
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - icon/logo.png
+
+flutter_native_splash:
+  color: "#FFFFFF"
+  image: icon/logo.png
+  android: true
+  ios: false
+  android_12:
+    color: "#FFFFFF"
+    image: icon/logo.png
